@@ -2,18 +2,51 @@
 <html lang="ru">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#1f1b17">
 <title>SHUUNO — политика конфиденциальности и поддержка</title>
+<link rel="icon" href="icon.png">
 <style>
-:root { color-scheme: light dark; }
-body { max-width: 40rem; margin: 0 auto; padding: 2rem 1rem; font: 17px/1.6 -apple-system, sans-serif; }
-h1 { line-height: 1.25; }
+@font-face { font-family: Unbounded; src: url(Unbounded.ttf); font-weight: 200 900; font-display: swap; }
+:root { color-scheme: dark; --ground: #1f1b17; --node: #2b2621; --gold: #e3bd78; --cream: #faf7f2; --text: #cbc2b5; }
+* { box-sizing: border-box; margin: 0; }
+html { scroll-behavior: smooth; }
+body { background: var(--ground); color: var(--text); font: 17px/1.65 -apple-system, system-ui, sans-serif; padding: 0 24px; }
+header, main, footer { max-width: 620px; margin: 0 auto; }
+header { padding: 56px 0 64px; }
+.brand { display: flex; align-items: center; gap: 14px; margin-bottom: 48px; color: var(--cream); font: 400 18px Unbounded, sans-serif; }
+.brand img { width: 52px; height: 52px; border-radius: 12px; }
+.brand a { margin-left: auto; font: 15px -apple-system, system-ui, sans-serif; }
+h1, h2 { font-family: Unbounded, sans-serif; color: var(--cream); text-wrap: balance; }
+h1 { font-size: clamp(19px, 6vw, 40px); font-weight: 300; line-height: 1.25; letter-spacing: -0.02em; margin-bottom: 24px; }
+header p { font-size: 20px; line-height: 1.55; }
+header .date { font-size: 14px; margin-top: 20px; opacity: .7; }
+section { position: relative; padding: 0 0 48px 40px; }
+section::before { content: ""; position: absolute; left: 0; top: 4px; width: 17px; height: 17px; border-radius: 50%; background: var(--node); border: 2px solid var(--gold); }
+section::after { content: ""; position: absolute; left: 8px; top: 25px; bottom: 0; width: 1px; background: var(--gold); opacity: .35; }
+section:last-child::after { display: none; }
+section:last-child::before { background: var(--gold); box-shadow: 0 0 0 6px rgb(227 189 120 / .18), 0 0 24px rgb(227 189 120 / .55); }
+h2 { font-size: 18px; font-weight: 400; line-height: 1.4; margin-bottom: 12px; }
+section p + p, ul, ul + p { margin-top: 12px; }
+ul { padding-left: 20px; }
+li::marker { color: var(--gold); }
+a { color: var(--gold); text-underline-offset: 3px; }
+a:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; border-radius: 2px; }
+footer { padding: 8px 0 48px; font-size: 14px; opacity: .6; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 </style>
-<h1>Политика конфиденциальности SHUUNO</h1>
-<p>Действует с 2026-12-11.</p>
+<header>
+<div class="brand"><img src="icon.png" alt="">SHUUNO<a href="#support">Поддержка</a></div>
+<h1>Политика конфиденциальности</h1>
 <p>SHUUNO — приложение для iPhone, которое помогает разобрать фотобиблиотеку. Коротко: мы не собираем ваши данные. Фото и информация о них не передаются разработчику или третьим лицам.</p>
+<p class="date">Действует с 2026-12-11.</p>
+</header>
+<main>
+<section>
 <h2>Доступ к фото</h2>
 <p>Приложение просит доступ к фотобиблиотеке, чтобы показывать фото, раскладывать их по альбомам и удалять по вашей команде. Всё это происходит на iPhone. Можно дать доступ только к выбранным фото, а также изменить или отозвать доступ в настройках iOS в любой момент.</p>
 <p>По вашим действиям приложение меняет библиотеку «Фото»: создаёт альбомы и группы, добавляет фото в альбомы и убирает из них, отмечает избранное, скрывает фото. Удаляет фото только после вашего подтверждения; удалённые хранятся в «Недавно удалённых» по правилам iOS.</p>
+</section>
+<section>
 <h2>Что хранится на iPhone</h2>
 <ul>
 <li>идентификаторы фото и альбомов;</li>
@@ -21,15 +54,28 @@ h1 { line-height: 1.25; }
 <li>настройки приложения.</li>
 </ul>
 <p>Копии фото приложение не сохраняет. Эти данные остаются на устройстве и удаляются вместе с приложением. Они могут входить в резервную копию iPhone, если она у вас включена; ею управляет Apple.</p>
+</section>
+<section>
 <h2>Сеть и iCloud</h2>
 <p>У приложения нет сервера, регистрации, рекламы, аналитики и сторонних библиотек. Если оригинал фото хранится только в iCloud, iOS загружает его из вашего iCloud, чтобы показать. Разработчик к этим данным доступа не имеет.</p>
+</section>
+<section>
 <h2>Отчёты Apple</h2>
 <p>Если в настройках iOS вы разрешили делиться аналитикой с разработчиками приложений, Apple может передать нам обезличенные отчёты о сбоях. Это настраивается в iOS: «Конфиденциальность и безопасность» → «Аналитика и улучшения».</p>
+</section>
+<section>
 <h2>Обращения в поддержку</h2>
 <p>Если вы напишете нам, мы получим ваш адрес и текст письма и используем их только для ответа.</p>
+</section>
+<section>
 <h2>Изменения</h2>
 <p>Если политика изменится, новая версия появится на этой странице с новой датой.</p>
-<h2 id="support">Поддержка и контакты</h2>
+</section>
+<section id="support">
+<h2>Поддержка и контакты</h2>
 <p>Вопросы, ошибки и предложения — на почту:</p>
 <p><a href="mailto:novvadim1@gmail.com">novvadim1@gmail.com</a></p>
+</section>
+</main>
+<footer>SHUUNO для iPhone</footer>
 </html>
